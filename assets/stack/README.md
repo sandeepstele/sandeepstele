@@ -1,1 +1,1 @@
-Stack badges use [Shields.io](https://shields.io/) and [Simple Icons](https://simpleicons.org/) logos. They are stored here so the profile does not need a live badge service to render them.
+The logos are from [Simple Icons](https://simpleicons.org/) via [Shields.io](https://shields.io/). Each badge is a standalone SVG.
