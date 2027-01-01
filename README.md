@@ -18,9 +18,7 @@ I'm a CS grad student at UIUC. I like working on ML systems, backend services, a
   <img src="assets/stack/fastapi.svg" alt="FastAPI" width="97" height="38">
   <img src="assets/stack/langgraph.svg" alt="LangGraph" width="113" height="38">
   <img src="assets/stack/docker.svg" alt="Docker" width="89" height="38">
-  <img src="assets/stack/espressif.svg" alt="ESP32" width="82" height="38">
 </p>
 
-Lately I've been testing [when LLMs call tools they don't need](https://github.com/sandeepstele/tool-abstention) and building [Tripwire](https://github.com/sandeepstele/tripwire) to catch coding agents that edit their own tests.
 
 [Website](https://sandeepstele.github.io/) · [LinkedIn](https://www.linkedin.com/in/sandeepstele/) · [Email](mailto:sandeep.sath7@gmail.com)
